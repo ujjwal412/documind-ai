@@ -1,0 +1,10 @@
+[System.IO.File]::WriteAllLines("$PWD\.gitignore", @(
+  "node_modules/",
+  ".venv/",
+  "venv/",
+  ".env",
+  ".env.*",
+  "__pycache__/",
+  "dist/",
+  "build/"
+))
